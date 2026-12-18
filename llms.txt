@@ -1,0 +1,25 @@
+# What-Security
+
+> Security research and bug bounty notes by Robbie Wiggins ("txt3rob") — command cheat sheets, how-to guides, side projects and a decade of disclosed findings. Every page below has a Markdown version: same path with a `.md` extension.
+
+## Pages
+
+- [Home](https://www.what-security.co.uk/): Who I am and recent coverage ([md](https://www.what-security.co.uk/index.md))
+- [About](https://www.what-security.co.uk/about/): About Robbie Wiggins ([md](https://www.what-security.co.uk/about.md))
+- [CLI Tips](https://www.what-security.co.uk/cli/): Day-to-day shell commands ([md](https://www.what-security.co.uk/cli.md))
+- [Projects](https://www.what-security.co.uk/projects/): Open source tools on GitHub ([md](https://www.what-security.co.uk/projects.md))
+- [Lab](https://www.what-security.co.uk/lab/): Side projects and live tools ([md](https://www.what-security.co.uk/lab.md))
+- [Media](https://www.what-security.co.uk/media/): Press coverage and Halls of Fame ([md](https://www.what-security.co.uk/media.md))
+- [How To](https://www.what-security.co.uk/howto/): Guide index ([md](https://www.what-security.co.uk/howto.md))
+
+## How-to guides
+
+- [Kubernetes](https://www.what-security.co.uk/kubernetes/): Kubernetes pentest commands ([md](https://www.what-security.co.uk/kubernetes.md))
+- [PostgreSQL](https://www.what-security.co.uk/postgresql/): PostgreSQL pentest commands ([md](https://www.what-security.co.uk/postgresql.md))
+- [S3](https://www.what-security.co.uk/s3/): AWS S3 bucket enumeration ([md](https://www.what-security.co.uk/s3.md))
+- [Jenkins](https://www.what-security.co.uk/jenkins/): Jenkins pentest commands ([md](https://www.what-security.co.uk/jenkins.md))
+- [WPScan](https://www.what-security.co.uk/wpscan/): WordPress enumeration with WPScan ([md](https://www.what-security.co.uk/wpscan.md))
+- [Fernet](https://www.what-security.co.uk/fernet/): Decoding Fernet tokens ([md](https://www.what-security.co.uk/fernet.md))
+- [Nmap](https://www.what-security.co.uk/nmap/): Nmap scanning cookbook ([md](https://www.what-security.co.uk/nmap.md))
+- [MySQL](https://www.what-security.co.uk/mysql/): SQL injection cheat sheet for MySQL ([md](https://www.what-security.co.uk/mysql.md))
+- [Misc](https://www.what-security.co.uk/misc/): Miscellaneous CLI tips ([md](https://www.what-security.co.uk/misc.md))

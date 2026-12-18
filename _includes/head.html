@@ -6,6 +6,9 @@
   <title>{% if page.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  {% assign md_slug = page.url | replace: '/', '' %}
+  {% if md_slug == '' %}{% assign md_slug = 'index' %}{% endif %}
+  <link rel="alternate" type="text/markdown" href="{{ site.url }}/{{ md_slug }}.md">
 
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}">
